@@ -15,14 +15,14 @@ resource "azurerm_container_group" "aci" {
 
   image_registry_credential {
     username = "acrchatbottomer"
-    password = "nqyam4MXc/VlEh0/fVPc52mpgw22rf+9UdgU1delUH+ACRAgy+P8"
+    password = ""
     server   = "acrchatbottomer.azurecr.io"
   }
 
   diagnostics {
     log_analytics {
       workspace_id = "ffdcf7ba-7aae-4bfe-aeab-71ce6dd53514"
-      workspace_key = "OsMaYMvtomraa2ebqCG7j/aUIDziIBXSkbqW3BlI1oTwBh+z1DUIPFWv/fTkHBxk0xJ1jK0UWTKY8X4WGV9I3w=="
+      workspace_key = ""
     }
   }
 
