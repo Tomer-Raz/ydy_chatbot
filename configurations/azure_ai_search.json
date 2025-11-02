@@ -1,0 +1,13 @@
+{
+  "search_services": {
+    "search1": {
+      "name": "chatbot-search-tomer",
+      "location": "westeurope",
+      "sku": "standard",
+      "semantic_search_sku": "standard",
+      "partition_count": 1,
+      "replica_count": 1,
+      "hosting_mode": "default"
+    }
+  }
+}

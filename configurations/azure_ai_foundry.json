@@ -1,0 +1,18 @@
+{
+  "foundry_property": {
+    "chat": {
+      "name": "chatbot-foundry-tomer",
+      "resource_group_id": "/subscriptions/097f24e6-7d2c-439a-b79e-1029c5ed0fa0/resourceGroups/chatbot_tomer_tutorial",
+      "location": "westeurope",
+      "sku": "S0",
+      "customSubDomainName":"chatbot-foundry-tomer"
+    }
+  },
+  "foundry_project_property": {
+    "chat": {
+      "name": "chat-foundry-tomer",
+      "location": "westeurope",
+      "displayName": "chat-foundry-tomer"
+    }
+  }
+}

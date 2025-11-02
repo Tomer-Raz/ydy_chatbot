@@ -1,0 +1,33 @@
+[
+  {
+    "key": "My_User_ID_SA_Storage_Blob_Data_Contributor",
+    "role": "Storage Blob Data Contributor",
+    "principal_id": "06a967f9-f2ad-4b3e-bee9-9812aaad8a2f",
+    "scope": "/subscriptions/097f24e6-7d2c-439a-b79e-1029c5ed0fa0/resourceGroups/chatbot_tomer_tutorial/providers/Microsoft.Storage/storageAccounts/chatbottomer"
+  },
+  {
+    "key": "My_User_ID_SA_Storage_Blob_Data_Owner",
+    "role": "Storage Blob Data Owner",
+    "principal_id": "06a967f9-f2ad-4b3e-bee9-9812aaad8a2f",
+    "scope": "/subscriptions/097f24e6-7d2c-439a-b79e-1029c5ed0fa0/resourceGroups/chatbot_tomer_tutorial/providers/Microsoft.Storage/storageAccounts/chatbottomer"
+  },
+  {
+    "key": "My_User_ID_SA_Search_Index_Data_Reader",
+    "role": "Search Index Data Reader",
+    "principal_id": "06a967f9-f2ad-4b3e-bee9-9812aaad8a2f",
+    "scope": "/subscriptions/097f24e6-7d2c-439a-b79e-1029c5ed0fa0/resourceGroups/chatbot_tomer_tutorial/providers/Microsoft.Search/searchServices/chatbot-search-tomer"
+  },
+  {
+    "key": "My_User_ID_On_Search",
+    "role": "Azure AI User",
+    "principal_id": "06a967f9-f2ad-4b3e-bee9-9812aaad8a2f",
+    "scope": "/subscriptions/097f24e6-7d2c-439a-b79e-1029c5ed0fa0/resourceGroups/chatbot_tomer_tutorial/providers/Microsoft.Search/searchServices/chatbot-search-tomer"
+  }
+  ,
+  {
+    "key": "My_User_ID_On_Foundry",
+    "role": "Azure AI User",
+    "principal_id": "06a967f9-f2ad-4b3e-bee9-9812aaad8a2f",
+    "scope": "/subscriptions/097f24e6-7d2c-439a-b79e-1029c5ed0fa0/resourceGroups/chatbot_tomer_tutorial/providers/Microsoft.CognitiveServices/accounts/chatbot-foundry-tomer"
+  }
+]

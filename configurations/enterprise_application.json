@@ -1,0 +1,5 @@
+{
+  "service_principals": {
+    "sp_pull": "tomer-sp-pull"
+  }
+}

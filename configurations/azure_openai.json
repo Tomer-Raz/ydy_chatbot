@@ -1,0 +1,11 @@
+{
+  "openai_accounts": {
+    "openai1": {
+      "name": "chatbot-openai-tomer",
+      "location": "westeurope",
+      "kind": "OpenAI",
+      "sku_name": "S0",
+      "custom_subdomain_name": "chatbot-openai-tomer"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "container_registries": {
+    "main": {
+      "name": "acrchatbottomer",
+      "sku": "Basic",
+      "admin_enabled": true,
+      "public_network_access_enabled": true,
+      "anonymous_pull_enabled": false,
+      "zone_redundancy_enabled": false,
+      "export_policy_enabled": true,
+      "network_rule_bypass_option": "AzureServices",
+      "tags": {}
+    }
+  }
+}
+

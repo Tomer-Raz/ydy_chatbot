@@ -1,0 +1,11 @@
+{
+  "workspaces": {
+    "workspace1": {
+      "name": "chatbot-law-tomer",
+      "sku": "PerGB2018",
+      "retention_in_days": 30,
+      "internet_ingestion_enabled": true,
+      "internet_query_enabled": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Terraform local state and cache
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform plans
+*.tfplan
+plan.out
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# .terraform.lock.hcl can be committed, keep it
+
+# Python / venv etc if relevant
+.venv/
+__pycache__/
+
+# Node stuff if you have frontend
+node_modules/
+
+# Big data samples (do not commit)
+modules/storage_account/Files/

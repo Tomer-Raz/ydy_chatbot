@@ -1,0 +1,21 @@
+  {
+    "location": "westeurope",
+    "storage_accounts": {
+      "chatbot": {
+        "name": "chatbottomer",
+        "account_tier": "Standard",
+        "account_replication_type": "LRS",
+        "account_kind": "StorageV2",
+        "public_network_access_enabled": true,
+        "allow_nested_items_to_be_public": true,
+        "network_action": "Allow",
+        "bypass": ["None"],
+        "containers": [
+          {
+            "name": "netflix",
+            "access_type": "private"
+          }
+        ]
+      }
+    }
+  }

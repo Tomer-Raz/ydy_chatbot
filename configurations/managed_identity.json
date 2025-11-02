@@ -1,0 +1,9 @@
+{  
+  "identities": {
+    "bot": {
+      "name": "tomer-identity",
+      "resource_group_name": "chatbot_tomer_tutorial",
+      "location": "westeurope"
+    }
+  }
+}
